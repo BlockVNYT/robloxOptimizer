@@ -1,16 +1,3 @@
---[[
-    BlockVNHub - optimized executor / Roblox client utility
-    Features:
-      - FPS / Ping monitor
-      - Boost FPS
-      - Remove Terrain (client-side world hiding)
-      - Hide Players
-      - Less VFX
-      - Bright / Off / Dark lighting
-      - Server Hop / Hop Less / Rejoin
-      - Anti-AFK
-      - Made by hxmanh - bolopvn
-]]
 
 if not game:IsLoaded() then
     game.Loaded:Wait()
